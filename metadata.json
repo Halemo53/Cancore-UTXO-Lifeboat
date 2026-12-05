@@ -1,0 +1,6 @@
+{
+  "name": "Canton UTXO Lifeboat",
+  "description": "Read-only analytics dashboard for Canton Network CC holders to monitor UTXO holding fee decay, prevent Amulet_ExpireV2 burns, and plan optimal coin merges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

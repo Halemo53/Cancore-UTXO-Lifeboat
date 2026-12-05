@@ -1,0 +1,82 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #FAFAF9;
+  --surface: #FFFFFF;
+  --border: #E7E5E4;
+  --text-primary: #1C1917;
+  --text-secondary: #78716C;
+  --brand: #0F766E;
+  --brand-light: #CCFBF1;
+  --brand-dark: #115E59;
+  --critical: #DC2626;
+  --critical-bg: #FEF2F2;
+  --warning: #D97706;
+  --warning-bg: #FFFBEB;
+  --healthy: #059669;
+  --healthy-bg: #ECFDF5;
+  --expired: #78716C;
+  --expired-bg: #F5F5F4;
+}
+
+.dark {
+  --bg: #0C0A09;
+  --surface: #1C1917;
+  --border: #292524;
+  --text-primary: #FAFAF9;
+  --text-secondary: #A8A29E;
+  --brand: #0F766E;
+  --brand-light: #134E4A;
+  --brand-dark: #115E59;
+  --critical: #F87171;
+  --critical-bg: rgba(127, 29, 29, 0.35);
+  --warning: #FBBF24;
+  --warning-bg: rgba(120, 53, 15, 0.35);
+  --healthy: #34D399;
+  --healthy-bg: rgba(6, 78, 59, 0.35);
+  --expired: #A8A29E;
+  --expired-bg: #292524;
+}
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-brand: var(--brand);
+  --color-brand-light: var(--brand-light);
+  --color-brand-dark: var(--brand-dark);
+  --color-canvas: var(--bg);
+  --color-surface: var(--surface);
+  --color-border-subtle: var(--border);
+  --color-primary: var(--text-primary);
+  --color-secondary: var(--text-secondary);
+}
+
+@layer base {
+  html {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    font-weight: 400;
+    line-height: 1.6;
+  }
+}
+
+.tabular-nums {
+  font-feature-settings: "tnum";
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
